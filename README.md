@@ -1,6 +1,6 @@
 
 ### Web Developer @DAndersonBurga 😎👋
-**Computer and Systems Engineering** student, Lambayeque-Perú. :)
+**Computer and Systems Engineering**, Lambayeque-Perú. :)
 
 ### About me
 * I love the flexibility and power of the Spring ecosystem for creating web applications, APIs, and services. :)
